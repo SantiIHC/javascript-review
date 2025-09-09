@@ -1,0 +1,17 @@
+{
+  "name": "Jjavascript-review",
+  "version": "1.0.0",
+  "description": "",
+  "author": "Web Applucation Development Team",
+  "License": "MIT",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependecies": {},
+  "private": true,
+  "dependencies": {
+    "uuid": "^13.0.0"
+  }
+}
